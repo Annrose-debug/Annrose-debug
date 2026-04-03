@@ -32,14 +32,6 @@ I build clean, responsive, and user-friendly web applications.
 
 ---
 
-## 📊 GitHub Stats  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Annrose-debug&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Annrose-debug&layout=compact)
-
----
-
 ## ⚡ What I Do  
 - Build web apps using React and modern tools  
 - Create responsive and interactive UIs  
