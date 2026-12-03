@@ -1,69 +1,72 @@
-# Hi, I'm Annrose 👋  
+# Annrose Akande
 
-**Software Developer | Cloud & IT Support Specialist**  
-I build clean applications, manage secure cloud infrastructure, and solve complex technical support challenges.
+**Software Developer · IT Support & Systems Troubleshooting**
 
----
-
-## About Me  
-- **Software Development:** Building responsive web applications and automation tools using JavaScript, Python, React, and Node.js.  
-- **IT Support & Systems:** Managing IT service operations, asset tracking, incident response workflows, and system diagnostics.  
-- **Cloud & Security:** Provisioning secure AWS infrastructure, managing IAM policies, and monitoring SIEM telemetry.  
-- **Goal:** Combining software development with hands-on IT support and cloud security engineering to deliver reliable systems.
+I build web applications and automation tools, and I keep the systems behind them running. My work spans full-stack development in JavaScript and Python on one side, and IT service operations, incident response, and system diagnostics on the other, backed by hands-on AWS and security monitoring. I like problems where good code and careful troubleshooting both matter.
 
 ---
 
-## Tech Stack & Toolkit  
+## What I Do
 
-### Software Development & Frontend  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-### Backend, Databases & APIs  
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-black?logo=express)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0055DA?logo=postman&logoColor=white)
-
-### IT Operations, Cloud & Security  
-![Jira](https://img.shields.io/badge/Jira_Service_Management-0052CC?logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-0052CC?logo=wazuh&logoColor=white)
+| Software & Web Development | IT Support & Systems |
+| --- | --- |
+| Responsive web apps with React, Node.js, and Flask | IT service desk operations, ticket routing, and SLA tracking |
+| Automation and diagnostic tooling in Python | Incident response workflows and system diagnostics |
+| REST APIs and MySQL-backed applications | IT asset management and device tracking |
+| Version-controlled, maintainable code with Git | Linux administration, AWS IAM, and SIEM monitoring |
 
 ---
 
-## Featured Projects  
+## Tech Stack & Tools
 
-### [Helpdesk Asset Tracker (Full Stack Web App)](./Helpdesk-Asset-Tracker)
-> Full-stack Python & Flask application for IT Asset Management (ITAM), centralizing hardware inventory tracking, device assignments, and IP management.
-
-### [Jira ITSM & Helpdesk Service Portal](./Jira-ITSM-Helpdesk-Lab)
-> IT Service Desk and Incident Management portal configured in Jira Service Management and Confluence, featuring SLA tracking, automated ticket routing, and self-service knowledge bases.
-
-### [Python Network Security Audit & Diagnostic Suite](./Python-Network-Security-Audit)
-> Multi-threaded Python security automation tool built for socket programming, endpoint resource monitoring, and automated HTML audit reporting.
-
-### [AWS Cloud Infrastructure & IAM Management](./AWS-Cloud-Infrastructure-IAM-Lab)
-> Cloud architecture project featuring an Nginx web server on Ubuntu EC2, custom IAM JSON security policies, and automated S3 access log archiving.
-
-### [Cloud SIEM & Telemetry Lab](./Cloud-SIEM-Wazuh-Lab)
-> Cloud SOC monitoring environment on AWS EC2 using Wazuh SIEM, optimizing Linux swap space and managing auth telemetry pipelines.
-
-### [Multi-VLAN Enterprise Network Topology Lab](./Multi-VLAN-Network-Lab)
-> Cisco Packet Tracer network architecture incorporating VLAN segmentation, Router-on-a-Stick routing, dynamic DHCP pools, and Access Control Lists.
+| Area | Tools |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Python, HTML5, CSS3 |
+| **Frontend** | React |
+| **Backend & Data** | Node.js, Express, Flask, MySQL, REST APIs |
+| **IT Service Management** | Jira Service Management, Confluence |
+| **Cloud & Infrastructure** | AWS (EC2, IAM, S3), Linux (Ubuntu), Nginx |
+| **Security & Networking** | Wazuh SIEM, Cisco Packet Tracer, VLANs, ACLs |
+| **Workflow** | Git |
 
 ---
 
-## Connect With Me  
+## Featured Projects
 
-- **Email:** annrose.akande@outlook.com  
-- **LinkedIn:** [linkedin.com/in/annrose-akande-a2a279349](http://www.linkedin.com/in/annrose-akande-a2a279349)
+### 🖥️ [Helpdesk Asset Tracker](https://github.com/Annrose-debug/Helpdesk-Asset-Tracker)
+Full-stack IT asset management (ITAM) web app.
+- **Solves:** Scattered hardware records. Centralizes inventory, device assignments, and IP management in one place.
+- **Built with:** Python, Flask
+
+### 🎫 [Jira ITSM & Helpdesk Service Portal](https://github.com/Annrose-debug/Jira-ITSM-Helpdesk-Lab)
+IT service desk and incident management portal.
+- **Solves:** Slow, untracked support requests. Adds SLA tracking, automated ticket routing, and a self-service knowledge base.
+- **Built with:** Jira Service Management, Confluence
+
+### 🔍 [Python Network Security Audit & Diagnostic Suite](https://github.com/Annrose-debug/Python-Network-Security-Audit)
+Multi-threaded security and diagnostics automation tool.
+- **Solves:** Manual endpoint checks. Automates socket-based network checks and resource monitoring, then generates HTML audit reports.
+- **Built with:** Python (multithreading, socket programming)
+
+### ☁️ [AWS Cloud Infrastructure & IAM Management](https://github.com/Annrose-debug/AWS-Cloud-Infrastructure-IAM-Lab)
+Cloud web hosting with least-privilege access control.
+- **Solves:** Securely hosting and auditing a web server. Runs Nginx on Ubuntu EC2 with custom IAM JSON policies and automated S3 access-log archiving.
+- **Built with:** AWS EC2, IAM, S3, Ubuntu, Nginx
+
+### 🛡️ [Cloud SIEM & Telemetry Lab](https://github.com/Annrose-debug/Cloud-SIEM-Wazuh-Lab)
+Cloud security monitoring environment.
+- **Solves:** Visibility into authentication activity. Deploys Wazuh SIEM on AWS EC2, manages auth telemetry pipelines, and tunes Linux swap space for stable performance.
+- **Built with:** Wazuh, AWS EC2, Linux
+
+### 🌐 [Multi-VLAN Enterprise Network Topology Lab](https://github.com/Annrose-debug/Multi-VLAN-Network-Lab)
+Segmented enterprise network design.
+- **Solves:** Flat, unsegmented networks. Implements VLAN segmentation, Router-on-a-Stick inter-VLAN routing, dynamic DHCP pools, and access control lists.
+- **Built with:** Cisco Packet Tracer
+
+---
+
+## Contact
+
+📧 [annrose.akande@outlook.com](mailto:annrose.akande@outlook.com) · 💼 [LinkedIn](https://www.linkedin.com/in/annrose-akande-a2a279349)
+
+Open to software development and IT support roles.
